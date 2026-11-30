@@ -1,0 +1,1306 @@
+{
+ "i18n": {
+  "en": {
+   "meta": {
+    "title": "VahanRoadSeva — Mechanic, towing & tyre help near you | Gujarat",
+    "description": "Stuck on the road? VahanRoadSeva finds verified mechanics, tow trucks, cranes, tyre and battery shops within 15 km and connects you with one call. Free app in Gujarati, Hindi and English, now live in Gujarat."
+   },
+   "footer": {
+    "tagline": "Vehicle help on every road.",
+    "product": "Product",
+    "company": "Company",
+    "legal": "Legal",
+    "about": "About",
+    "contact": "Contact / Helpline",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "deleteAccount": "Delete Account",
+    "rights": "All rights reserved.",
+    "madeIn": "Made in India",
+    "ownedBy": "Owned and operated by"
+   },
+   "misc": {
+    "langLabel": "Language",
+    "themeLight": "Light",
+    "themeDark": "Dark",
+    "backHome": "Back to home"
+   },
+   "download": {
+    "kicker": "Download",
+    "title": "Coming soon to both stores.",
+    "sub": "The apps are in final testing. Leave your number or email and we'll tell you the moment they're live.",
+    "android": "Google Play",
+    "ios": "App Store",
+    "soon": "Coming soon",
+    "notifyPlaceholder": "Your email or mobile number",
+    "notifyBtn": "Notify me",
+    "notifyError": "Enter a valid email or a 10-digit mobile number.",
+    "notifyDone": "Thank you! We'll let you know the moment the apps go live."
+   },
+   "ownerSteps": [
+    {
+     "title": "You & your shop",
+     "desc": "Name, mobile number, shop name, experience."
+    },
+    {
+     "title": "Shop location",
+     "desc": "One tap on 'use current location' — or place the pin yourself."
+    },
+    {
+     "title": "Shop photos",
+     "desc": "3+ photos earn the Trusted badge."
+    },
+    {
+     "title": "Aadhaar or GST",
+     "desc": "Either one is enough. Customers never see it."
+    },
+    {
+     "title": "Your services",
+     "desc": "Services, vehicles and companies you work on."
+    }
+   ],
+   "nav": {
+    "story": "How it works",
+    "features": "Features",
+    "owners": "For shops",
+    "services": "Services",
+    "about": "About",
+    "contact": "Contact",
+    "download": "Get the app",
+    "lang": "Language"
+   },
+   "hero": {
+    "eyebrow": "Coming soon · Android & iOS",
+    "line1": "Stuck on the road?",
+    "line2": "Why worry? I'm right here with you!",
+    "signature": "VahanRoadSeva",
+    "sub": "VahanRoadSeva finds verified mechanics, towing, cranes and tyre shops within 15 km of you, and connects you with one call.",
+    "cta": "Get the app",
+    "ctaSecondary": "See how it works",
+    "chips": [
+     "Verified shops",
+     "Within 15 km",
+     "Free to use",
+     "ગુજરાતી · हिंदी · English"
+    ],
+    "launch": "Launching first in Gujarat",
+    "title1": "Vehicle help near you,",
+    "title2": "in one app.",
+    "lead": "Find a verified mechanic, tow truck, crane, tyre or battery shop within 15 km and call them directly. Free to use, in Gujarati, Hindi and English.",
+    "notify": "Notify me at launch",
+    "storesLabel": "Coming soon on",
+    "stat1": "vehicle services",
+    "stat2": "first search radius",
+    "stat3": "commission",
+    "card1": "1.2 km away",
+    "card1sub": "Nearest shop first",
+    "card2": "Identity checked",
+    "card2sub": "Aadhaar or GST",
+    "card3": "Call the shop directly",
+    "card3sub": "No middleman",
+    "watch": "Watch with sound",
+    "mute": "Mute",
+    "film": "Watch the film",
+    "soundTap": "sound on tap"
+   },
+   "story": {
+    "label": "A breakdown, start to finish",
+    "hint": "Scroll",
+    "replay": "Watch again",
+    "sign": "Ahmedabad 40 km",
+    "scenes": [
+     {
+      "tag": "On the highway",
+      "title": "Just another drive home.",
+      "body": "Ravi is 40 km from Ahmedabad. The road is empty, the engine is quiet."
+     },
+     {
+      "tag": "Breakdown",
+      "title": "Then the engine stops.",
+      "body": "Smoke from the bonnet. Hazards on. No garage in sight, no number to call."
+     },
+     {
+      "tag": "Stranded",
+      "title": "Stuck on the highway.",
+      "body": "Ravi steps out of the car. No garage nearby, no one he knows."
+     },
+     {
+      "tag": "A helping hand",
+      "title": "Someone knows the way.",
+      "body": "A passer-by stops. The answer is already on Ravi's phone."
+     },
+     {
+      "tag": "Get the app",
+      "title": "Download. Tap. Call.",
+      "body": "VahanRoadSeva from the app store, then Mechanic → Car → Hyundai. The nearest verified shop is 1.2 km away."
+     },
+     {
+      "tag": "Help arrives",
+      "title": "The mechanic is here.",
+      "body": "Rajesh from Shree Krishna Auto Works gets to work while Ravi watches."
+     },
+     {
+      "tag": "Back on the road",
+      "title": "Fixed. Thank you!",
+      "body": "No commission. Just the nearest honest mechanic."
+     }
+    ],
+    "thought": "Oh no… what do I do now?",
+    "ask": "What happened?",
+    "reply": "My vehicle has broken down!",
+    "helper": "Why worry? The VahanRoadSeva app is there!",
+    "thanks": "Thank you, VahanRoadSeva!",
+    "soundOn": "Sound on",
+    "soundOff": "Sound off",
+    "logoTag": "Help, one tap away.",
+    "store": {
+     "search": "VahanRoadSeva",
+     "sub": "Vehicle help near you",
+     "get": "GET",
+     "open": "OPEN",
+     "rating": "4.9 ★ · Free",
+     "installing": "Installing…"
+    },
+    "phone": {
+     "welcome": "Welcome 👋",
+     "name": "Ravi Mehta",
+     "helpline": "Helpline",
+     "servicesTitle": "Which service do you need?",
+     "services": [
+      "Mechanic",
+      "Towing",
+      "Tyre puncture",
+      "Battery",
+      "Crane & JCB",
+      "Key service"
+     ],
+     "companyStep": "Mechanic · Car",
+     "companyTitle": "Which company is your car?",
+     "companies": [
+      "Maruti Suzuki",
+      "Hyundai",
+      "Tata Motors",
+      "Mahindra",
+      "Kia",
+      "Toyota"
+     ],
+     "next": "Continue",
+     "shopsTitle": "Nearby shops",
+     "within": "Within 15 km",
+     "verified": "Verified",
+     "trusted": "Trusted",
+     "shop": "Shree Krishna Auto Works",
+     "owner": "Rajesh Patel · 12 yrs",
+     "shop2": "Gujarat Vehicle Care",
+     "call": "Call",
+     "calling": "Calling…",
+     "onWay": "On the way · 8 min",
+     "location": "NH-48 · near Ahmedabad",
+     "nearby": "5 verified shops nearby"
+    }
+   },
+   "features": {
+    "kicker": "Why VahanRoadSeva",
+    "title": "Built for the moment you're stuck.",
+    "radius": {
+     "title": "Nearest first",
+     "body": "Shops within 15 km of you, nearest first. Nothing in range? The search widens automatically.",
+     "value": "15 km",
+     "within": "Within 15 km",
+     "beyond": "Beyond 15 km",
+     "phases": [
+      "Searching within 15 km…",
+      "Nearest shop found · 1.2 km",
+      "No shop within 15 km",
+      "Searching further · found at 18.6 km"
+     ]
+    },
+    "verified": {
+     "title": "Verified",
+     "body": "Every shop's identity is checked with Aadhaar or GST before it goes live."
+    },
+    "trusted": {
+     "title": "Trusted",
+     "body": "A complete profile and 3+ real photos, so you see the shop before you call."
+    },
+    "lang": {
+     "title": "Speaks your language",
+     "body": "Switch the whole app between Gujarati, Hindi and English, anytime."
+    },
+    "vehicles": {
+     "title": "Not just cars",
+     "also": "We also serve these vehicles",
+     "body": "Cars, trucks, luxury buses and Tempo pickups.",
+     "list": [
+      "Car",
+      "Truck",
+      "Luxury bus",
+      "Tempo"
+     ]
+    },
+    "helpline": {
+     "title": "A real helpline",
+     "body": "Stuck with the app? Call our team in Gujarati, Hindi or English.",
+     "cta": "Call now"
+    },
+    "free": {
+     "title": "No commission",
+     "body": "Every person calls free. Shops register free. Nobody in the middle.",
+     "value": "₹0"
+    }
+   },
+   "owners": {
+    "kicker": "For shop owners",
+    "title": "Register your shop in just 5 steps.",
+    "sub": "Now customers will find you. You won't have to go looking for customers.",
+    "stepLabel": "Step",
+    "ctaTitle": "Ready in 10 minutes.",
+    "benefits": [
+     "Free forever",
+     "Direct calls to your number",
+     "Verified & Trusted badges"
+    ],
+    "cta": "Download to register",
+    "note": "Approval usually within 24–48 hours.",
+    "swipeHint": "Swipe to move between steps · hold to pause",
+    "done": "All 5 steps complete"
+   },
+   "services": {
+    "kicker": "15 services",
+    "title": "Every kind of help, one tap away.",
+    "sub": "From a flat tyre at midnight to a crane on the highway. Pick a service and VahanRoadSeva shows verified shops near you.",
+    "swipe": "Swipe to explore",
+    "newLabel": "New",
+    "find": "Find nearby"
+   },
+   "fleet": {
+    "kicker": "Every vehicle",
+    "title": "Not just cars.",
+    "title2": "Every vehicle on the road.",
+    "sub": "Tell the app your vehicle and its company, and you only see shops that actually work on it.",
+    "companies": "companies",
+    "popular": "Popular companies",
+    "drag": "Drag to rotate",
+    "items": [
+     {
+      "name": "Car",
+      "sub": "Hatchback, sedan, SUV"
+     },
+     {
+      "name": "Truck",
+      "sub": "Heavy & commercial"
+     },
+     {
+      "name": "Luxury Bus",
+      "sub": "Luxury bus & coach"
+     },
+     {
+      "name": "Tempo",
+      "sub": "Small pickup & goods carrier"
+     }
+    ]
+   },
+   "statement": "Every road. Every vehicle. Every language. Help, one tap away.",
+   "page": {
+    "back": "Back to home",
+    "about": {
+     "title": "About VahanRoadSeva",
+     "p1": "A vehicle breaks down where it breaks down: on the highway, in a village lane, at the edge of town. Finding honest help there is still a phone call to a friend of a friend.",
+     "p2": "VahanRoadSeva fixes that. We connect people with verified repair shops within 15 km, mechanics, towing, cranes and JCBs, tyre and battery shops and more, and let them talk directly, in one tap.",
+     "p3": "Every shop on the platform is checked by our team with Aadhaar or GST before it goes live. Shops register free and pay no commission; people call free. The platform works in Gujarati, Hindi and English, because help should speak your language.",
+     "p4": "We are starting in Gujarat, and building for every road in India."
+    },
+    "contact": {
+     "title": "Contact & Helpline",
+     "sub": "Our team helps in Gujarati, Hindi and English.",
+     "call": "Call now",
+     "wa": "WhatsApp us",
+     "email": "Email",
+     "write": "Write to us",
+     "hours": "Every day, 9:00 AM – 9:00 PM IST"
+    }
+   }
+  },
+  "gu": {
+   "meta": {
+    "title": "વાહનરોડસેવા — તમારી નજીક મિકેનિક, ટોઇંગ અને ટાયરની મદદ | ગુજરાત",
+    "description": "રસ્તામાં અટકી ગયા છો? વાહનરોડસેવા 15 કિમીની અંદર ચકાસાયેલ મિકેનિક, ટો ટ્રક, ક્રેન, ટાયર અને બેટરી શોપ શોધે છે અને એક કૉલથી જોડે છે. મફત એપ, ગુજરાતી, હિંદી અને English માં, સૌથી પહેલાં ગુજરાતમાં."
+   },
+   "footer": {
+    "tagline": "દરેક રસ્તા પર વાહન મદદ.",
+    "product": "પ્રોડક્ટ",
+    "company": "કંપની",
+    "legal": "કાનૂની",
+    "about": "અમારા વિશે",
+    "contact": "સંપર્ક / હેલ્પલાઇન",
+    "privacy": "ગોપનીયતા નીતિ",
+    "terms": "સેવાની શરતો",
+    "deleteAccount": "ખાતું ડિલીટ કરો",
+    "rights": "બધા હક્કો સુરક્ષિત.",
+    "madeIn": "ભારતમાં બનેલ",
+    "ownedBy": "માલિકી અને સંચાલન:"
+   },
+   "misc": {
+    "langLabel": "ભાષા",
+    "themeLight": "લાઇટ",
+    "themeDark": "ડાર્ક",
+    "backHome": "હોમ પર પાછા"
+   },
+   "download": {
+    "kicker": "ડાઉનલોડ",
+    "title": "બંને સ્ટોર પર જલ્દી આવી રહ્યું છે.",
+    "sub": "એપ્સ અંતિમ ટેસ્ટિંગમાં છે. તમારો નંબર કે ઈમેલ મૂકો — લાઇવ થતાં જ અમે જણાવીશું.",
+    "android": "Google Play",
+    "ios": "App Store",
+    "soon": "જલ્દી આવશે",
+    "notifyPlaceholder": "તમારો ઈમેલ અથવા મોબાઇલ નંબર",
+    "notifyBtn": "મને જણાવો",
+    "notifyError": "માન્ય ઈમેલ અથવા 10 અંકનો મોબાઇલ નંબર લખો.",
+    "notifyDone": "આભાર! એપ્સ લાઇવ થતાં જ અમે તમને જણાવીશું."
+   },
+   "ownerSteps": [
+    {
+     "title": "તમે અને તમારી દુકાન",
+     "desc": "નામ, મોબાઇલ નંબર, દુકાનનું નામ, અનુભવ."
+    },
+    {
+     "title": "દુકાનનું સ્થળ",
+     "desc": "'હાલનું સ્થળ વાપરો' પર એક ટૅપ — અથવા જાતે પિન મૂકો."
+    },
+    {
+     "title": "દુકાનના ફોટા",
+     "desc": "3+ ફોટાથી 'ભરોસાપાત્ર' બેજ મળે."
+    },
+    {
+     "title": "આધાર અથવા GST",
+     "desc": "બેમાંથી કોઈ પણ એક પૂરતું. ગ્રાહકોને ક્યારેય દેખાતું નથી."
+    },
+    {
+     "title": "તમારી સેવાઓ",
+     "desc": "સેવાઓ, વાહનો અને કંપનીઓ જેના પર તમે કામ કરો છો."
+    }
+   ],
+   "nav": {
+    "story": "કેવી રીતે કામ કરે",
+    "features": "ખાસિયતો",
+    "owners": "દુકાનદારો માટે",
+    "services": "સેવાઓ",
+    "about": "અમારા વિશે",
+    "contact": "સંપર્ક",
+    "download": "એપ મેળવો",
+    "lang": "ભાષા"
+   },
+   "hero": {
+    "eyebrow": "જલ્દી આવી રહ્યું છે · Android અને iOS",
+    "line1": "રસ્તામાં અટકી ગયા છો?",
+    "line2": "ચિંતા શા માટે કરો છો, હું છું ને તમારી સાથે!",
+    "signature": "વાહનરોડસેવા",
+    "sub": "વાહનરોડસેવા 15 કિમીની અંદરના ચકાસાયેલ મિકેનિક, ટોઇંગ, ક્રેન અને ટાયર શોપ શોધે છે, અને એક જ કૉલથી તમને સીધા જોડે છે.",
+    "cta": "એપ મેળવો",
+    "ctaSecondary": "કેવી રીતે કામ કરે તે જુઓ",
+    "chips": [
+     "ચકાસાયેલ દુકાનો",
+     "15 કિમીની અંદર",
+     "વાપરવા માટે મફત",
+     "ગુજરાતી · हिंदी · English"
+    ],
+    "launch": "સૌથી પહેલાં ગુજરાતમાં લોન્ચ",
+    "title1": "તમારી નજીક વાહનની મદદ,",
+    "title2": "એક જ એપમાં.",
+    "lead": "15 કિમીની અંદર ચકાસાયેલ મિકેનિક, ટો ટ્રક, ક્રેન, ટાયર કે બેટરી શોપ શોધો અને સીધો કૉલ કરો. વાપરવા માટે મફત, ગુજરાતી, હિંદી અને English માં.",
+    "notify": "લોન્ચ થાય ત્યારે જણાવો",
+    "storesLabel": "જલ્દી આવી રહ્યું છે",
+    "stat1": "વાહન સેવાઓ",
+    "stat2": "પહેલી શોધનું અંતર",
+    "stat3": "કમિશન",
+    "card1": "1.2 કિમી દૂર",
+    "card1sub": "સૌથી નજીકની દુકાન પહેલાં",
+    "card2": "ઓળખ ચકાસાયેલ",
+    "card2sub": "આધાર કે GST",
+    "card3": "દુકાનને સીધો કૉલ",
+    "card3sub": "વચ્ચે કોઈ નહીં",
+    "watch": "અવાજ સાથે જુઓ",
+    "mute": "મ્યૂટ કરો",
+    "film": "ફિલ્મ જુઓ",
+    "soundTap": "ટૅપ પર અવાજ"
+   },
+   "story": {
+    "label": "એક બ્રેકડાઉન, શરૂથી અંત સુધી",
+    "hint": "સ્ક્રોલ કરો",
+    "replay": "ફરી જુઓ",
+    "sign": "અમદાવાદ 40 કિમી",
+    "scenes": [
+     {
+      "tag": "હાઇવે પર",
+      "title": "રોજની જેમ ઘરે જવાનો રસ્તો.",
+      "body": "રવિ અમદાવાદથી 40 કિમી દૂર છે. રસ્તો ખાલી છે, એન્જિન શાંત છે."
+     },
+     {
+      "tag": "બ્રેકડાઉન",
+      "title": "અને અચાનક એન્જિન બંધ.",
+      "body": "બોનેટમાંથી ધુમાડો. હેઝાર્ડ લાઇટ ચાલુ. આસપાસ કોઈ ગેરેજ નહીં, કોઈ નંબર નહીં."
+     },
+     {
+      "tag": "અટવાયા",
+      "title": "હાઇવે પર અટવાઈ ગયા.",
+      "body": "રવિ ગાડીમાંથી બહાર આવે છે. આસપાસ કોઈ ગેરેજ નહીં, કોઈ ઓળખીતું નહીં."
+     },
+     {
+      "tag": "મદદનો હાથ",
+      "title": "કોઈકને રસ્તો ખબર છે.",
+      "body": "પસાર થતા એક ભાઈ રોકાય છે. ઉકેલ રવિના ફોનમાં જ છે."
+     },
+     {
+      "tag": "એપ મેળવો",
+      "title": "ડાઉનલોડ. ટૅપ. કૉલ.",
+      "body": "એપ સ્ટોરમાંથી વાહનરોડસેવા, પછી મિકેનિક → કાર → Hyundai. સૌથી નજીકની ચકાસાયેલ દુકાન ફક્ત 1.2 કિમી દૂર."
+     },
+     {
+      "tag": "મદદ આવી",
+      "title": "મિકેનિક આવી ગયા.",
+      "body": "શ્રી કૃષ્ણ ઓટો વર્ક્સના રાજેશભાઈ કામ શરૂ કરે છે, રવિ બાજુમાં ઊભા રહીને જુએ છે."
+     },
+     {
+      "tag": "ફરી રસ્તા પર",
+      "title": "રિપેર થયું. આભાર!",
+      "body": "કોઈ કમિશન નહીં. ફક્ત સૌથી નજીકનો પ્રામાણિક મિકેનિક."
+     }
+    ],
+    "thought": "અરે યાર, હવે હું શું કરું?",
+    "ask": "શું થયું?",
+    "reply": "અરે, ગાડી ખરાબ થઈ ગઈ!",
+    "helper": "ચિંતા શું કામ કરો — વાહનરોડસેવા એપ છે ને!",
+    "thanks": "Thank you, VahanRoadSeva!",
+    "soundOn": "અવાજ ચાલુ",
+    "soundOff": "અવાજ બંધ",
+    "logoTag": "મદદ, ફક્ત એક ટૅપ દૂર.",
+    "store": {
+     "search": "VahanRoadSeva",
+     "sub": "તમારી નજીક વાહન મદદ",
+     "get": "મેળવો",
+     "open": "ખોલો",
+     "rating": "4.9 ★ · મફત",
+     "installing": "ઇન્સ્ટોલ થઈ રહ્યું છે…"
+    },
+    "phone": {
+     "welcome": "સ્વાગત છે 👋",
+     "name": "રવિ મહેતા",
+     "helpline": "હેલ્પલાઇન",
+     "servicesTitle": "કઈ સેવા જોઈએ?",
+     "services": [
+      "મિકેનિક",
+      "ટોઇંગ",
+      "ટાયર પંક્ચર",
+      "બેટરી",
+      "ક્રેન અને JCB",
+      "ચાવી સેવા"
+     ],
+     "companyStep": "મિકેનિક · કાર",
+     "companyTitle": "તમારી કાર કઈ કંપનીની છે?",
+     "companies": [
+      "Maruti Suzuki",
+      "Hyundai",
+      "Tata Motors",
+      "Mahindra",
+      "Kia",
+      "Toyota"
+     ],
+     "next": "આગળ વધો",
+     "shopsTitle": "નજીકની દુકાનો",
+     "within": "15 કિમીની અંદર",
+     "verified": "ચકાસાયેલ",
+     "trusted": "ભરોસાપાત્ર",
+     "shop": "શ્રી કૃષ્ણ ઓટો વર્ક્સ",
+     "owner": "રાજેશ પટેલ · 12 વર્ષ",
+     "shop2": "ગુજરાત વ્હીકલ કેર",
+     "call": "કૉલ કરો",
+     "calling": "કૉલ ચાલુ…",
+     "onWay": "રસ્તામાં છે · 8 મિનિટ",
+     "location": "NH-48 · અમદાવાદ પાસે",
+     "nearby": "નજીકમાં 5 ચકાસાયેલ દુકાનો"
+    }
+   },
+   "features": {
+    "kicker": "શા માટે વાહનરોડસેવા",
+    "title": "તમે અટકો, એ ક્ષણ માટે જ બનાવ્યું.",
+    "radius": {
+     "title": "સૌથી નજીક પહેલાં",
+     "body": "તમારાથી 15 કિમીની અંદરની દુકાનો, સૌથી નજીકની પહેલાં. અંદર કોઈ નથી? શોધ આપમેળે આગળ વધે છે.",
+     "value": "15 કિમી",
+     "within": "15 કિમીની અંદર",
+     "beyond": "15 કિમીથી આગળ",
+     "phases": [
+      "15 કિમીમાં શોધી રહ્યા છીએ…",
+      "સૌથી નજીકની દુકાન મળી · 1.2 કિમી",
+      "15 કિમીમાં કોઈ દુકાન નથી",
+      "આગળ શોધ્યું · 18.6 કિમી પર મળી"
+     ]
+    },
+    "verified": {
+     "title": "ચકાસાયેલ",
+     "body": "દરેક દુકાનની ઓળખ લાઇવ થતાં પહેલાં આધાર અથવા GST થી ચકાસાય છે."
+    },
+    "trusted": {
+     "title": "ભરોસાપાત્ર",
+     "body": "પૂરી પ્રોફાઇલ અને 3+ સાચા ફોટા, જેથી કૉલ પહેલાં જ દુકાન જોઈ શકો."
+    },
+    "lang": {
+     "title": "તમારી ભાષા બોલે છે",
+     "body": "આખી એપ ગુજરાતી, હિંદી અને અંગ્રેજીમાં. ગમે ત્યારે બદલો."
+    },
+    "vehicles": {
+     "title": "ફક્ત કાર નહીં",
+     "also": "આ વાહનો માટે પણ સેવા મળે છે",
+     "body": "કાર, ટ્રક, લક્ઝરી બસ અને ટેમ્પો.",
+     "list": [
+      "કાર",
+      "ટ્રક",
+      "લક્ઝરી બસ",
+      "ટેમ્પો"
+     ]
+    },
+    "helpline": {
+     "title": "સાચી હેલ્પલાઇન",
+     "body": "એપમાં મુશ્કેલી? અમારી ટીમને ગુજરાતી, હિન્દી કે અંગ્રેજીમાં કૉલ કરો.",
+     "cta": "હમણાં કૉલ કરો"
+    },
+    "free": {
+     "title": "કોઈ કમિશન નહીં",
+     "body": "દરેક વ્યક્તિ મફત કૉલ કરે. દુકાનો મફત નોંધાય. વચ્ચે કોઈ નહીં.",
+     "value": "₹0"
+    }
+   },
+   "owners": {
+    "kicker": "દુકાનદારો માટે",
+    "title": "તમારી દુકાનની નોંધણી કરો ફક્ત ૫ સ્ટેપ્સમાં",
+    "sub": "હવે ગ્રાહકો તમને શોધશે, તમારે ગ્રાહકોને શોધવા નહીં પડે.",
+    "stepLabel": "પગલું",
+    "ctaTitle": "10 મિનિટમાં તૈયાર.",
+    "benefits": [
+     "હંમેશાં મફત",
+     "તમારા નંબર પર સીધા કૉલ",
+     "ચકાસાયેલ અને ભરોસાપાત્ર બેજ"
+    ],
+    "cta": "નોંધણી માટે એપ ડાઉનલોડ કરો",
+    "note": "મંજૂરી સામાન્ય રીતે 24–48 કલાકમાં.",
+    "swipeHint": "પગલાં બદલવા સરકાવો · રોકવા દબાવી રાખો",
+    "done": "પાંચેય પગલાં પૂર્ણ"
+   },
+   "services": {
+    "kicker": "15 સેવાઓ",
+    "title": "દરેક પ્રકારની મદદ, એક ટૅપ દૂર.",
+    "sub": "રાત્રે પંક્ચરથી લઈને હાઇવે પર ક્રેન સુધી. સેવા પસંદ કરો અને વાહનરોડસેવા તમારી નજીકની ચકાસાયેલ દુકાનો બતાવશે.",
+    "swipe": "જોવા માટે સરકાવો",
+    "newLabel": "નવું",
+    "find": "નજીકમાં શોધો"
+   },
+   "fleet": {
+    "kicker": "દરેક વાહન",
+    "title": "ફક્ત કાર નહીં.",
+    "title2": "રસ્તા પરનું દરેક વાહન.",
+    "sub": "એપને તમારું વાહન અને તેની કંપની જણાવો, અને તેના પર કામ કરતી દુકાનો જ દેખાશે.",
+    "companies": "કંપનીઓ",
+    "popular": "લોકપ્રિય કંપનીઓ",
+    "drag": "ફેરવવા માટે ખેંચો",
+    "items": [
+     {
+      "name": "કાર",
+      "sub": "હેચબેક, સેડાન, SUV"
+     },
+     {
+      "name": "ટ્રક",
+      "sub": "ભારે અને કોમર્શિયલ"
+     },
+     {
+      "name": "લક્ઝરી બસ",
+      "sub": "લક્ઝરી બસ અને કોચ"
+     },
+     {
+      "name": "ટેમ્પો",
+      "sub": "નાનું પિકઅપ અને માલવાહક"
+     }
+    ]
+   },
+   "statement": "દરેક રસ્તો. દરેક વાહન. દરેક ભાષા. મદદ, ફક્ત એક ટૅપ દૂર.",
+   "page": {
+    "back": "હોમ પર પાછા",
+    "about": {
+     "title": "વાહનરોડસેવા વિશે",
+     "p1": "વાહન જ્યાં બગડે ત્યાં બગડે છે: હાઇવે પર, ગામની ગલીમાં, શહેરની ધાર પર. ત્યાં પ્રામાણિક મદદ શોધવી એટલે આજે પણ ઓળખીતાના ઓળખીતાને ફોન.",
+     "p2": "વાહનરોડસેવા આ બદલે છે. અમે દરેક વ્યક્તિને 15 કિમીની અંદરની ચકાસાયેલ દુકાનો સાથે જોડીએ છીએ, મિકેનિક, ટોઇંગ, ક્રેન અને JCB, ટાયર અને બેટરી શોપ અને વધુ, અને એક ટૅપમાં સીધી વાત કરાવીએ છીએ.",
+     "p3": "પ્લેટફોર્મ પરની દરેક દુકાન લાઇવ થતાં પહેલાં અમારી ટીમ આધાર અથવા GST થી ચકાસે છે. દુકાનો મફત નોંધાય છે અને કોઈ કમિશન આપતી નથી; દરેક વ્યક્તિ મફત કૉલ કરે છે. પ્લેટફોર્મ ગુજરાતી, હિંદી અને અંગ્રેજીમાં ચાલે છે, કારણ કે મદદ તમારી ભાષા બોલવી જોઈએ.",
+     "p4": "અમે ગુજરાતથી શરૂ કરીએ છીએ, અને ભારતના દરેક રસ્તા માટે બનાવી રહ્યા છીએ."
+    },
+    "contact": {
+     "title": "સંપર્ક અને હેલ્પલાઇન",
+     "sub": "અમારી ટીમ ગુજરાતી, હિંદી અને અંગ્રેજીમાં મદદ કરશે.",
+     "call": "હમણાં કૉલ કરો",
+     "wa": "વોટ્સએપ પર લખો",
+     "email": "ઈમેલ",
+     "write": "અમને લખો",
+     "hours": "દરરોજ, સવારે 9:00 – રાત્રે 9:00 IST"
+    }
+   }
+  },
+  "hi": {
+   "meta": {
+    "title": "वाहनरोडसेवा — आपके पास मैकेनिक, टोइंग और टायर की मदद | गुजरात",
+    "description": "रास्ते में अटक गए हैं? वाहनरोडसेवा 15 किमी के अंदर सत्यापित मैकेनिक, टो ट्रक, क्रेन, टायर और बैटरी शॉप खोजता है और एक कॉल से जोड़ता है। मुफ़्त ऐप, गुजराती, हिंदी और English में, सबसे पहले गुजरात में।"
+   },
+   "footer": {
+    "tagline": "हर सड़क पर वाहन मदद.",
+    "product": "प्रोडक्ट",
+    "company": "कंपनी",
+    "legal": "क़ानूनी",
+    "about": "हमारे बारे में",
+    "contact": "संपर्क / हेल्पलाइन",
+    "privacy": "गोपनीयता नीति",
+    "terms": "सेवा की शर्तें",
+    "deleteAccount": "खाता हटाएँ",
+    "rights": "सर्वाधिकार सुरक्षित।",
+    "madeIn": "भारत में निर्मित",
+    "ownedBy": "स्वामित्व एवं संचालन:"
+   },
+   "misc": {
+    "langLabel": "भाषा",
+    "themeLight": "लाइट",
+    "themeDark": "डार्क",
+    "backHome": "होम पर वापस"
+   },
+   "download": {
+    "kicker": "डाउनलोड",
+    "title": "दोनों स्टोर पर जल्द आ रहा है.",
+    "sub": "ऐप्स फ़ाइनल टेस्टिंग में हैं। अपना नंबर या ईमेल छोड़ें — लाइव होते ही हम बताएँगे।",
+    "android": "Google Play",
+    "ios": "App Store",
+    "soon": "जल्द आएगा",
+    "notifyPlaceholder": "आपका ईमेल या मोबाइल नंबर",
+    "notifyBtn": "मुझे बताएँ",
+    "notifyError": "सही ईमेल या 10 अंकों का मोबाइल नंबर लिखें.",
+    "notifyDone": "धन्यवाद! ऐप्स लाइव होते ही हम आपको बताएँगे।"
+   },
+   "ownerSteps": [
+    {
+     "title": "आप और आपकी दुकान",
+     "desc": "नाम, मोबाइल नंबर, दुकान का नाम, अनुभव।"
+    },
+    {
+     "title": "दुकान की लोकेशन",
+     "desc": "'वर्तमान लोकेशन' पर एक टैप — या खुद पिन लगाएँ।"
+    },
+    {
+     "title": "दुकान की फ़ोटो",
+     "desc": "3+ फ़ोटो से 'भरोसेमंद' बैज मिलता है।"
+    },
+    {
+     "title": "आधार या GST",
+     "desc": "दोनों में से कोई एक काफ़ी है। ग्राहकों को कभी नहीं दिखता।"
+    },
+    {
+     "title": "आपकी सेवाएँ",
+     "desc": "सेवाएँ, वाहन और कंपनियाँ जिन पर आप काम करते हैं।"
+    }
+   ],
+   "nav": {
+    "story": "कैसे काम करता है",
+    "features": "ख़ासियतें",
+    "owners": "दुकानदारों के लिए",
+    "services": "सेवाएँ",
+    "about": "हमारे बारे में",
+    "contact": "संपर्क",
+    "download": "ऐप पाएँ",
+    "lang": "भाषा"
+   },
+   "hero": {
+    "eyebrow": "जल्द आ रहा है · Android और iOS",
+    "line1": "रास्ते में अटक गए हैं?",
+    "line2": "चिंता क्यों करते हैं, मैं हूँ ना आपके साथ!",
+    "signature": "वाहनरोडसेवा",
+    "sub": "वाहनरोडसेवा 15 किमी के अंदर सत्यापित मैकेनिक, टोइंग, क्रेन और टायर शॉप खोजता है, और एक ही कॉल से आपको सीधे जोड़ता है।",
+    "cta": "ऐप पाएँ",
+    "ctaSecondary": "देखें कैसे काम करता है",
+    "chips": [
+     "सत्यापित दुकानें",
+     "15 किमी के अंदर",
+     "इस्तेमाल मुफ़्त",
+     "ગુજરાતી · हिंदी · English"
+    ],
+    "launch": "सबसे पहले गुजरात में लॉन्च",
+    "title1": "आपके पास वाहन की मदद,",
+    "title2": "एक ही ऐप में.",
+    "lead": "15 किमी के अंदर सत्यापित मैकेनिक, टो ट्रक, क्रेन, टायर या बैटरी शॉप खोजें और सीधे कॉल करें। इस्तेमाल मुफ़्त, गुजराती, हिंदी और English में।",
+    "notify": "लॉन्च पर बताएँ",
+    "storesLabel": "जल्द आ रहा है",
+    "stat1": "वाहन सेवाएँ",
+    "stat2": "पहली खोज का दायरा",
+    "stat3": "कमीशन",
+    "card1": "1.2 किमी दूर",
+    "card1sub": "सबसे नज़दीकी दुकान पहले",
+    "card2": "पहचान सत्यापित",
+    "card2sub": "आधार या GST",
+    "card3": "दुकान को सीधे कॉल",
+    "card3sub": "बीच में कोई नहीं",
+    "watch": "आवाज़ के साथ देखें",
+    "mute": "म्यूट करें",
+    "film": "फ़िल्म देखें",
+    "soundTap": "टैप पर आवाज़"
+   },
+   "story": {
+    "label": "एक ब्रेकडाउन, शुरू से अंत तक",
+    "hint": "स्क्रॉल करें",
+    "replay": "फिर से देखें",
+    "sign": "अहमदाबाद 40 किमी",
+    "scenes": [
+     {
+      "tag": "हाईवे पर",
+      "title": "रोज़ की तरह घर का रास्ता.",
+      "body": "रवि अहमदाबाद से 40 किमी दूर है। सड़क खाली है, इंजन शांत है।"
+     },
+     {
+      "tag": "ब्रेकडाउन",
+      "title": "और अचानक इंजन बंद.",
+      "body": "बोनट से धुआँ। हैज़र्ड लाइट चालू। आसपास कोई गैराज नहीं, कोई नंबर नहीं।"
+     },
+     {
+      "tag": "फँस गए",
+      "title": "हाईवे पर फँस गए.",
+      "body": "रवि गाड़ी से बाहर आते हैं। आसपास कोई गैराज नहीं, कोई जान-पहचान वाला नहीं।"
+     },
+     {
+      "tag": "मदद का हाथ",
+      "title": "किसी को रास्ता पता है.",
+      "body": "एक राहगीर रुकता है. हल रवि के फ़ोन में ही है।"
+     },
+     {
+      "tag": "ऐप पाएँ",
+      "title": "डाउनलोड. टैप. कॉल.",
+      "body": "ऐप स्टोर से वाहनरोडसेवा, फिर मैकेनिक → कार → Hyundai। सबसे नज़दीकी सत्यापित दुकान सिर्फ़ 1.2 किमी दूर।"
+     },
+     {
+      "tag": "मदद पहुँची",
+      "title": "मैकेनिक आ गए.",
+      "body": "श्री कृष्ण ऑटो वर्क्स के राजेश जी काम शुरू करते हैं, रवि पास खड़े होकर देखते हैं।"
+     },
+     {
+      "tag": "फिर सड़क पर",
+      "title": "ठीक हो गई. धन्यवाद!",
+      "body": "कोई कमीशन नहीं। बस सबसे नज़दीकी ईमानदार मैकेनिक।"
+     }
+    ],
+    "thought": "अरे यार, अब मैं क्या करूँ?",
+    "ask": "क्या हुआ?",
+    "reply": "अरे, गाड़ी खराब हो गई!",
+    "helper": "चिंता क्यों करते हो — वाहनरोडसेवा ऐप है ना!",
+    "thanks": "Thank you, VahanRoadSeva!",
+    "soundOn": "आवाज़ चालू",
+    "soundOff": "आवाज़ बंद",
+    "logoTag": "मदद, बस एक टैप दूर.",
+    "store": {
+     "search": "VahanRoadSeva",
+     "sub": "आपके पास वाहन मदद",
+     "get": "पाएँ",
+     "open": "खोलें",
+     "rating": "4.9 ★ · मुफ़्त",
+     "installing": "इंस्टॉल हो रहा है…"
+    },
+    "phone": {
+     "welcome": "स्वागत है 👋",
+     "name": "रवि मेहता",
+     "helpline": "हेल्पलाइन",
+     "servicesTitle": "कौन सी सेवा चाहिए?",
+     "services": [
+      "मैकेनिक",
+      "टोइंग",
+      "टायर पंक्चर",
+      "बैटरी",
+      "क्रेन और JCB",
+      "चाबी सेवा"
+     ],
+     "companyStep": "मैकेनिक · कार",
+     "companyTitle": "आपकी कार किस कंपनी की है?",
+     "companies": [
+      "Maruti Suzuki",
+      "Hyundai",
+      "Tata Motors",
+      "Mahindra",
+      "Kia",
+      "Toyota"
+     ],
+     "next": "आगे बढ़ें",
+     "shopsTitle": "नज़दीकी दुकानें",
+     "within": "15 किमी के अंदर",
+     "verified": "सत्यापित",
+     "trusted": "भरोसेमंद",
+     "shop": "श्री कृष्ण ऑटो वर्क्स",
+     "owner": "राजेश पटेल · 12 साल",
+     "shop2": "गुजरात व्हीकल केयर",
+     "call": "कॉल करें",
+     "calling": "कॉल चालू…",
+     "onWay": "रास्ते में · 8 मिनट",
+     "location": "NH-48 · अहमदाबाद के पास",
+     "nearby": "पास में 5 सत्यापित दुकानें"
+    }
+   },
+   "features": {
+    "kicker": "क्यों वाहनरोडसेवा",
+    "title": "उस पल के लिए बना, जब आप अटक जाएँ.",
+    "radius": {
+     "title": "सबसे नज़दीकी पहले",
+     "body": "आपसे 15 किमी के अंदर की दुकानें, सबसे नज़दीकी पहले। दायरे में कोई नहीं? खोज अपने-आप आगे बढ़ती है।",
+     "value": "15 किमी",
+     "within": "15 किमी के अंदर",
+     "beyond": "15 किमी से आगे",
+     "phases": [
+      "15 किमी में खोज रहे हैं…",
+      "सबसे नज़दीकी दुकान मिली · 1.2 किमी",
+      "15 किमी में कोई दुकान नहीं",
+      "आगे खोजा · 18.6 किमी पर मिली"
+     ]
+    },
+    "verified": {
+     "title": "सत्यापित",
+     "body": "हर दुकान की पहचान लाइव होने से पहले आधार या GST से जाँची जाती है।"
+    },
+    "trusted": {
+     "title": "भरोसेमंद",
+     "body": "पूरी प्रोफ़ाइल और 3+ असली फ़ोटो, ताकि कॉल से पहले ही दुकान देख सकें।"
+    },
+    "lang": {
+     "title": "आपकी भाषा बोलता है",
+     "body": "पूरा ऐप गुजराती, हिंदी और अंग्रेज़ी में। कभी भी बदलें।"
+    },
+    "vehicles": {
+     "title": "सिर्फ़ कार नहीं",
+     "also": "इन वाहनों के लिए भी सेवा मिलती है",
+     "body": "कार, ट्रक, लक्ज़री बस और टेंपो।",
+     "list": [
+      "कार",
+      "ट्रक",
+      "लक्ज़री बस",
+      "टेंपो"
+     ]
+    },
+    "helpline": {
+     "title": "असली हेल्पलाइन",
+     "body": "ऐप में दिक्कत? हमारी टीम को गुजराती, हिंदी या अंग्रेज़ी में कॉल करें।",
+     "cta": "अभी कॉल करें"
+    },
+    "free": {
+     "title": "कोई कमीशन नहीं",
+     "body": "हर व्यक्ति मुफ़्त कॉल करे। दुकानें मुफ़्त रजिस्टर हों। बीच में कोई नहीं।",
+     "value": "₹0"
+    }
+   },
+   "owners": {
+    "kicker": "दुकानदारों के लिए",
+    "title": "अपनी दुकान का रजिस्ट्रेशन करें सिर्फ़ ५ स्टेप्स में",
+    "sub": "अब ग्राहक आपको ढूँढेंगे, आपको ग्राहकों को ढूँढना नहीं पड़ेगा।",
+    "stepLabel": "कदम",
+    "ctaTitle": "10 मिनट में तैयार.",
+    "benefits": [
+     "हमेशा मुफ़्त",
+     "आपके नंबर पर सीधे कॉल",
+     "सत्यापित और भरोसेमंद बैज"
+    ],
+    "cta": "रजिस्टर करने के लिए ऐप डाउनलोड करें",
+    "note": "मंज़ूरी आमतौर पर 24–48 घंटों में।",
+    "swipeHint": "स्टेप बदलने के लिए स्वाइप करें · रोकने के लिए दबाए रखें",
+    "done": "पाँचों कदम पूरे"
+   },
+   "services": {
+    "kicker": "15 सेवाएँ",
+    "title": "हर तरह की मदद, एक टैप दूर।",
+    "sub": "रात में पंक्चर से लेकर हाईवे पर क्रेन तक. सेवा चुनें और वाहनरोडसेवा आपके पास की सत्यापित दुकानें दिखाएगा।",
+    "swipe": "देखने के लिए स्वाइप करें",
+    "newLabel": "नया",
+    "find": "पास में खोजें"
+   },
+   "fleet": {
+    "kicker": "हर वाहन",
+    "title": "सिर्फ़ कार नहीं.",
+    "title2": "सड़क का हर वाहन.",
+    "sub": "ऐप को अपना वाहन और उसकी कंपनी बताइए, और सिर्फ़ उस पर काम करने वाली दुकानें दिखेंगी।",
+    "companies": "कंपनियाँ",
+    "popular": "लोकप्रिय कंपनियाँ",
+    "drag": "घुमाने के लिए खींचें",
+    "items": [
+     {
+      "name": "कार",
+      "sub": "हैचबैक, सेडान, SUV"
+     },
+     {
+      "name": "ट्रक",
+      "sub": "भारी और कमर्शियल"
+     },
+     {
+      "name": "लक्ज़री बस",
+      "sub": "लक्ज़री बस और कोच"
+     },
+     {
+      "name": "टेंपो",
+      "sub": "छोटा पिकअप और मालवाहक"
+     }
+    ]
+   },
+   "statement": "हर सड़क. हर वाहन. हर भाषा. मदद, बस एक टैप दूर.",
+   "page": {
+    "back": "होम पर वापस",
+    "about": {
+     "title": "वाहनरोडसेवा के बारे में",
+     "p1": "वाहन वहीं बिगड़ता है जहाँ बिगड़ता है: हाईवे पर, गाँव की गली में, शहर के किनारे। वहाँ ईमानदार मदद खोजना आज भी जान-पहचान वालों को फ़ोन करना है।",
+     "p2": "वाहनरोडसेवा इसे बदलता है। हम हर व्यक्ति को 15 किमी के अंदर की सत्यापित दुकानों से जोड़ते हैं, मैकेनिक, टोइंग, क्रेन और JCB, टायर और बैटरी शॉप और बहुत कुछ, और एक टैप में सीधी बात कराते हैं।",
+     "p3": "प्लेटफ़ॉर्म की हर दुकान लाइव होने से पहले हमारी टीम आधार या GST से जाँचती है। दुकानें मुफ़्त रजिस्टर होती हैं और कोई कमीशन नहीं देतीं; हर व्यक्ति मुफ़्त कॉल करता है। प्लेटफ़ॉर्म गुजराती, हिंदी और अंग्रेज़ी में चलता है, क्योंकि मदद आपकी भाषा बोलनी चाहिए।",
+     "p4": "हम गुजरात से शुरू कर रहे हैं, और भारत की हर सड़क के लिए बना रहे हैं।"
+    },
+    "contact": {
+     "title": "संपर्क और हेल्पलाइन",
+     "sub": "हमारी टीम गुजराती, हिंदी और अंग्रेज़ी में मदद करेगी।",
+     "call": "अभी कॉल करें",
+     "wa": "व्हाट्सऐप पर लिखें",
+     "email": "ईमेल",
+     "write": "हमें लिखें",
+     "hours": "हर दिन, सुबह 9:00 – रात 9:00 IST"
+    }
+   }
+  }
+ },
+ "services": [
+  {
+   "id": "mechanics",
+   "flow": "vehicle",
+   "group": "repair",
+   "name": {
+    "gu": "મિકેનિક",
+    "hi": "मैकेनिक",
+    "en": "Mechanic"
+   },
+   "desc": {
+    "gu": "એન્જિન, ક્લચ, બ્રેક અને બ્રેકડાઉન રિપેર.",
+    "hi": "इंजन, क्लच, ब्रेक और ब्रेकडाउन रिपेयर।",
+    "en": "Engine, clutch, brakes and breakdown repair."
+   }
+  },
+  {
+   "id": "towing",
+   "flow": "vehicle",
+   "group": "rescue",
+   "name": {
+    "gu": "ટોઇંગ સેવા",
+    "hi": "टोइंग सेवा",
+    "en": "Towing"
+   },
+   "desc": {
+    "gu": "તમારું વાહન સલામત રીતે ગેરેજ સુધી.",
+    "hi": "आपका वाहन सुरक्षित गैराज तक।",
+    "en": "Your vehicle, safely to the garage."
+   }
+  },
+  {
+   "id": "puncture",
+   "flow": "direct",
+   "group": "rescue",
+   "name": {
+    "gu": "ટાયર પંક્ચર",
+    "hi": "टायर पंक्चर",
+    "en": "Tyre Puncture"
+   },
+   "desc": {
+    "gu": "ઝડપી પંક્ચર રિપેર, હાઇવે પર પણ.",
+    "hi": "तुरंत पंक्चर रिपेयर, हाईवे पर भी।",
+    "en": "Quick puncture repair, even on the highway."
+   }
+  },
+  {
+   "id": "battery",
+   "flow": "direct",
+   "group": "rescue",
+   "name": {
+    "gu": "બેટરી શોપ",
+    "hi": "बैटरी शॉप",
+    "en": "Battery Shop"
+   },
+   "desc": {
+    "gu": "જમ્પ-સ્ટાર્ટ, તપાસ અથવા નવી બેટરી.",
+    "hi": "जंप-स्टार्ट, जाँच या नई बैटरी।",
+    "en": "Jump-start, check-up or a new battery."
+   }
+  },
+  {
+   "id": "crane",
+   "flow": "crane",
+   "group": "rescue",
+   "name": {
+    "gu": "ક્રેન અને JCB",
+    "hi": "क्रेन और JCB",
+    "en": "Crane & JCB"
+   },
+   "desc": {
+    "gu": "ભારે વાહન ઉપાડવા, ખોદકામ અને માટીકામ.",
+    "hi": "भारी वाहन उठाना, खुदाई और मिट्टी का काम।",
+    "en": "Lift heavy vehicles, digging and earth work."
+   }
+  },
+  {
+   "id": "autoparts",
+   "flow": "vehicle",
+   "group": "repair",
+   "name": {
+    "gu": "ઓટો પાર્ટ્સ",
+    "hi": "ऑटो पार्ट्स",
+    "en": "Auto Parts"
+   },
+   "desc": {
+    "gu": "તમારા વાહન અને કંપનીના અસલી સ્પેર પાર્ટ્સ.",
+    "hi": "आपके वाहन और कंपनी के असली स्पेयर पार्ट्स।",
+    "en": "Genuine spare parts for your vehicle and company."
+   }
+  },
+  {
+   "id": "electrical",
+   "flow": "vehicle",
+   "group": "repair",
+   "name": {
+    "gu": "ઇલેક્ટ્રિકલ વાયરિંગ",
+    "hi": "इलेक्ट्रिकल वायरिंग",
+    "en": "Electrical Wiring"
+   },
+   "desc": {
+    "gu": "વાયરિંગ, લાઇટ, ફ્યુઝ અને સ્ટાર્ટર.",
+    "hi": "वायरिंग, लाइट, फ्यूज़ और स्टार्टर।",
+    "en": "Wiring, lights, fuses and starters."
+   }
+  },
+  {
+   "id": "key",
+   "flow": "vehicle",
+   "group": "repair",
+   "name": {
+    "gu": "ચાવી સેવા",
+    "hi": "चाबी सेवा",
+    "en": "Key Service"
+   },
+   "desc": {
+    "gu": "ખોવાયેલી ચાવી, ડુપ્લિકેટ ચાવી કે લૉક થયેલું વાહન.",
+    "hi": "खोई चाबी, डुप्लिकेट चाबी या लॉक हुआ वाहन।",
+    "en": "Lost key, duplicate key or a locked vehicle."
+   }
+  },
+  {
+   "id": "bs6",
+   "flow": "vehicle",
+   "group": "repair",
+   "name": {
+    "gu": "BS6 અને BS4 કાર",
+    "hi": "BS6 और BS4 कार",
+    "en": "BS6 & BS4 Cars"
+   },
+   "desc": {
+    "gu": "BS6 અને BS4 વાહનોનું ECU સ્કેનિંગ અને ખામીનું નિદાન.",
+    "hi": "BS6 और BS4 वाहनों की ECU स्कैनिंग और फ़ॉल्ट जाँच।",
+    "en": "ECU scanning and fault diagnosis for BS6 & BS4 vehicles."
+   }
+  },
+  {
+   "id": "tyreshop",
+   "flow": "direct",
+   "group": "care",
+   "name": {
+    "gu": "ટાયર શોપ",
+    "hi": "टायर शॉप",
+    "en": "Tyre Shop"
+   },
+   "desc": {
+    "gu": "નવા ટાયર, એલાઇનમેન્ટ અને બેલેન્સિંગ.",
+    "hi": "नए टायर, अलाइनमेंट और बैलेंसिंग।",
+    "en": "New tyres, alignment and balancing."
+   }
+  },
+  {
+   "id": "denting",
+   "flow": "vehicle",
+   "group": "care",
+   "name": {
+    "gu": "ડેન્ટિંગ પેઇન્ટિંગ",
+    "hi": "डेंटिंग पेंटिंग",
+    "en": "Denting & Painting"
+   },
+   "desc": {
+    "gu": "ગોબા, રંગકામ અને અકસ્માત રિપેર.",
+    "hi": "डेंट, पेंट और एक्सीडेंट रिपेयर।",
+    "en": "Dents, paint work and accident repair."
+   }
+  },
+  {
+   "id": "washing",
+   "flow": "vehicle",
+   "group": "care",
+   "name": {
+    "gu": "વોશિંગ સેવા",
+    "hi": "वॉशिंग सेवा",
+    "en": "Washing"
+   },
+   "desc": {
+    "gu": "વોશ, ફોમ અને અંદરની સફાઈ.",
+    "hi": "वॉश, फोम और अंदर की सफाई।",
+    "en": "Wash, foam and interior cleaning."
+   }
+  },
+  {
+   "id": "scrap",
+   "flow": "vehicle",
+   "group": "care",
+   "name": {
+    "gu": "સ્ક્રેપ ડીલર",
+    "hi": "स्क्रैप डीलर",
+    "en": "Scrap Dealer"
+   },
+   "desc": {
+    "gu": "જૂના વાહનનો યોગ્ય ભાવ અને જૂના સ્પેર પાર્ટ્સ.",
+    "hi": "पुराने वाहन का सही दाम और पुराने स्पेयर पार्ट्स।",
+    "en": "A fair price for old vehicles, plus used spare parts."
+   }
+  },
+  {
+   "id": "ev",
+   "flow": "direct",
+   "group": "energy",
+   "name": {
+    "gu": "ઇલેક્ટ્રિક ચાર્જિંગ સ્ટેશન",
+    "hi": "इलेक्ट्रिक चार्जिंग स्टेशन",
+    "en": "EV Charging Station"
+   },
+   "desc": {
+    "gu": "ઇલેક્ટ્રિક વાહન માટે સૌથી નજીકનું ચાર્જર.",
+    "hi": "इलेक्ट्रिक वाहन के लिए सबसे नज़दीकी चार्जर।",
+    "en": "The nearest charger for your electric vehicle."
+   }
+  },
+  {
+   "id": "cng",
+   "flow": "direct",
+   "group": "energy",
+   "name": {
+    "gu": "CNG પંપ",
+    "hi": "CNG पंप",
+    "en": "CNG Pump"
+   },
+   "desc": {
+    "gu": "કાર, ઓટો અને ટેમ્પો માટે નજીકનો CNG પંપ.",
+    "hi": "कार, ऑटो और टेंपो के लिए नज़दीकी CNG पंप।",
+    "en": "The nearest CNG pump for cars, autos and Tempo."
+   }
+  }
+ ],
+ "groups": [
+  {
+   "id": "all",
+   "name": {
+    "gu": "બધી સેવાઓ",
+    "hi": "सभी सेवाएँ",
+    "en": "All services"
+   }
+  },
+  {
+   "id": "rescue",
+   "name": {
+    "gu": "રસ્તા પર મદદ",
+    "hi": "सड़क पर मदद",
+    "en": "Roadside rescue"
+   }
+  },
+  {
+   "id": "repair",
+   "name": {
+    "gu": "રિપેર અને પાર્ટ્સ",
+    "hi": "रिपेयर और पार्ट्स",
+    "en": "Repair & parts"
+   }
+  },
+  {
+   "id": "care",
+   "name": {
+    "gu": "ટાયર અને સંભાળ",
+    "hi": "टायर और देखभाल",
+    "en": "Tyres & care"
+   }
+  },
+  {
+   "id": "energy",
+   "name": {
+    "gu": "ઇંધણ અને ચાર્જિંગ",
+    "hi": "ईंधन और चार्जिंग",
+    "en": "Fuel & charging"
+   }
+  }
+ ],
+ "fleet": {
+  "ids": [
+   "car",
+   "truck",
+   "bus",
+   "dalu"
+  ],
+  "counts": [
+   35,
+   13,
+   11,
+   15
+  ],
+  "companies": [
+   [
+    "Maruti Suzuki",
+    "Hyundai",
+    "Tata Motors",
+    "Mahindra",
+    "Kia",
+    "Toyota",
+    "Honda",
+    "MG",
+    "Renault",
+    "Skoda",
+    "Volkswagen",
+    "Nissan",
+    "Citroën",
+    "Jeep",
+    "Mercedes-Benz",
+    "BMW",
+    "Audi"
+   ],
+   [
+    "Tata Motors",
+    "Ashok Leyland",
+    "Mahindra",
+    "Eicher",
+    "BharatBenz",
+    "SML Isuzu",
+    "Force Motors",
+    "Isuzu",
+    "Volvo",
+    "Scania"
+   ],
+   [
+    "Tata Motors",
+    "Ashok Leyland",
+    "Eicher",
+    "BharatBenz",
+    "Force Motors",
+    "SML Isuzu",
+    "Volvo",
+    "Scania",
+    "Mercedes-Benz"
+   ],
+   [
+    "Tata Motors",
+    "Mahindra",
+    "Maruti Suzuki",
+    "Bajaj",
+    "Piaggio",
+    "Force Motors",
+    "Ashok Leyland",
+    "Atul Auto",
+    "Eicher",
+    "TVS"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,17 @@
+export const store = {
+  get(key: string): string | null {
+    try {
+      return localStorage.getItem(key);
+    } catch {
+      return null;
+    }
+  },
+  set(key: string, value: string): void {
+    try {
+      localStorage.setItem(key, value);
+    } catch {
+    }
+  },
+};
+
+export const KEYS = { lang: "vrs-lang2", theme: "vrs3-theme", notified: "vrs-notified" } as const;
